@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"gh repo create song-to-mv --public --source=. --remote=origin --push 2>&1 || gh repo create song-to-mv --private --source=. --remote=origin --push 2>&1\",\"description\":\"Create GitHub repo a...",
+  "error": "Exit code 1\n`--push` enabled but no commits found in /Users/kyuheejo/Documents/song-to-mv\n`--push` enabled but no commits found in /Users/kyuheejo/Documents/song-to-mv",
+  "timestamp": "2026-03-13T13:58:42.578Z",
+  "retry_count": 1
+}
